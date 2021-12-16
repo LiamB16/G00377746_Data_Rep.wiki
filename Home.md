@@ -6,13 +6,13 @@ my project is based on the popular game Pokemon, where people can catch and trai
 references:
 
 APIs:
-pokeapi.com - names
-github.com/pokeapi - images
+pokeapi.com - names,
+github.com/pokeapi - images,
 
 YouTube:
-florinPop - POkedex
-Chris Styte - fun with API'S
-PedroTech - Building a Pokemon Web App
+florinPop - Pokedex,
+Chris Styte - fun with API'S,
+PedroTech - Building a Pokemon Web App,
 Tamas Acs - Build your own pokedex
 
 
